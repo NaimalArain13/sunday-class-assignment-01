@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(to bottom, #6a3ab2, #3ab9d5);
+    color: white;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.auth-buttons button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.auth-buttons .signup {
+    background-color: #8a2be2;
+    color: white;
+}
+
+.auth-buttons .login {
+    background-color: white;
+    color: black;
+    margin-left: 10px;
+}
+
+.hero {
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 80px;
+    margin: 0;
+    font-weight: 300;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 20px 0 40px;
+}
+
+.cta-buttons button {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.cta-buttons .start-designing {
+    background-color: white;
+    color: black;
+}
+
+.cta-buttons .explore {
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    border: 1px solid white;
+}
+
+.design-pieces {
+    position: relative;
+    height: 100px;
+    margin-top: 50px;
+}
+
+.design-pieces div {
+    position: absolute;
+    bottom: 0;
+    border-radius: 15px;
+}
+
+.design-pieces div:nth-child(1) {
+    background-color: #ff4e8c;
+    width: 80px;
+    height: 80px;
+    left: 20%;
+    transform: rotate(30deg);
+}
+
+.design-pieces div:nth-child(2) {
+    background-color: #ffc84e;
+    width: 100px;
+    height: 50px;
+    left: 50%;
+    transform: rotate(-20deg);
+}
+
+.design-pieces div:nth-child(3) {
+    background-color: #8a2be2;
+    width: 60px;
+    height: 90px;
+    right: 20%;
+    transform: rotate(15deg);
+}
